@@ -177,7 +177,7 @@ function dayPanel(entry) {
       )
     ),
     entry.schedule
-      ? el('div', { class: 'day-card-schedule-preview' }, sectionCard('SCHEDULE', scheduleTimeline(entry.schedule, state.refData), 'section-card schedule'))
+      ? el('div', { class: 'day-card-schedule-preview' }, sectionCard(el('a', { href: 'https://organon-transit.cinaedvsstudios.workers.dev/', target: '_blank', rel: 'noopener noreferrer', style: 'color:inherit;text-decoration:none', title: 'Open Organon Transit' }, '🚆 SCHEDULE'), scheduleTimeline(entry.schedule, state.refData), 'section-card schedule'))
       : el('p', { class: 'muted no-details' }, 'No schedule for selected day.')
   );
 }
